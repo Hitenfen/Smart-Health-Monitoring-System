@@ -1,12 +1,4 @@
-"""
-File: dashboard_ui.py
-Project: Smart Health Monitoring System (REVA University - R24EJ806)
-Author: Vasanth A N
-Description: Extends the FastAPI backend with a caregiver web dashboard endpoint
-             (/dashboard) and JSON query endpoints (/api/v1/alerts, /api/v1/summary)
-             for real-time patient monitoring, sensor quality inspection, and alert
-             auditing.
-"""
+
 import json
 import sqlite3
 from typing import List

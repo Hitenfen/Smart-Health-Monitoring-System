@@ -1,12 +1,4 @@
-"""
-File: ml_hybrid_pipeline.py
-Project: Smart Health Monitoring System (REVA University - R24EJ806)
-Author: Vasanth A N
-Description: Implements quality-aware preprocessing, rolling feature engineering,
-             z-score standardization, subject-independent ML training/evaluation,
-             hybrid anomaly scoring (A_t = w_r*R_t + w_m*M_t + w_q*Q_t),
-             multi-state alert engine, and reproducible evaluation metrics.
-"""
+
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Tuple, Union

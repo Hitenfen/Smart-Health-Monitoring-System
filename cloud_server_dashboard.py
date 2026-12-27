@@ -159,6 +159,7 @@ def ingest_telemetry(pkt: TelemetryIn) -> dict:
 
 @app.post("/api/v1/portal/test-reading", dependencies=[Depends(require_caregiver_token)])
 def portal_test_reading(payload: dict) -> dict:
+
   
     import re
     from datetime import datetime, timezone
@@ -171,6 +172,7 @@ def portal_test_reading(payload: dict) -> dict:
     values = {key: payload.get(key) for key in allowed}
     if any(values.get(key) is None for key in ("hr", "spo2", "temp", "bp_sys", "bp_dia")):
         raise HTTPException(status_code=422, detail="All five vital readings are required")
+                    
 
     with sqlite3.connect(DB_PATH) as conn:
         row = conn.execute("SELECT COALESCE(MAX(seq_id), 0) + 1 FROM telemetry_log WHERE device_id = ?", (device_id,)).fetchone()

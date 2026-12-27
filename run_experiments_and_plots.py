@@ -1,17 +1,4 @@
-"""
-File: run_experiments_and_plots.py
-Project: Smart Health Monitoring System (REVA University - R24EJ806)
-Author: Vasanth A N
-Description: Generates synthetic multi-subject physiological datasets (24 subjects,
-             4,800 samples) with controlled clinical anomalies and sensor motion
-             artifacts, benchmarks 6 ML models (5 supervised + Isolation Forest)
-             under GroupShuffleSplit, evaluates network store-and-forward recovery,
-             prints all tables, saves plots to ./results and the trained hybrid
-             model to ./hybrid_model.joblib for the cloud server.
 
-All numbers printed by this script come from SYNTHETIC data. They demonstrate the
-pipeline; they are not measurements from hardware or human subjects.
-"""
 import json
 import time
 from pathlib import Path

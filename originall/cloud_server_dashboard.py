@@ -1,15 +1,4 @@
-"""
-File: cloud_server_dashboard.py
-Project: Smart Health Monitoring System (REVA University - R24EJ806)
-Author: Vasanth A N
-Description: Authenticated REST API server for receiving ESP32 telemetry packets,
-             logging end-to-end latency L_i, running hybrid ML anomaly detection,
-             and persisting audit-ready alert histories to SQLite.
 
-Run:  set HEALTH_DEVICE_TOKEN and HEALTH_CAREGIVER_TOKEN, then
-      uvicorn cloud_server_dashboard:app --host 0.0.0.0 --port 8443 \
-              --ssl-keyfile key.pem --ssl-certfile cert.pem
-"""
 import json
 import logging
 import sqlite3

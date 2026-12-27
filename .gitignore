@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+secrets.h
+*.pem
+
+# Database and local data
+*.db
+*.sqlite
+*.sqlite3
+
+# ML generated files
+*.joblib
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
